@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsalan Khan | Android Developer & AI Enthusiast</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+        .container { max-width: 1100px; margin: auto; padding: 0 20px; }
+        
+        header {
+            padding: 60px 0 30px;
+            text-align: center;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 1px solid #334155;
+        }
+        .profile-img {
+            width: 120px; height: 120px; border-radius: 50%; object-fit: cover;
+            border: 4px solid #38bdf8; margin-bottom: 20px; box-shadow: 0 0 25px rgba(56,189,248,0.3);
+        }
+        h1 { font-size: 2.8rem; font-weight: 700; color: #f8fafc; }
+        .title { font-size: 1.2rem; color: #38bdf8; margin: 10px 0 20px; font-weight: 500; }
+        .contact-links a {
+            color: #94a3b8; margin: 0 15px; font-size: 1.5rem;
+            transition: color 0.3s ease, transform 0.3s ease; display: inline-block;
+        }
+        .contact-links a:hover { color: #38bdf8; transform: translateY(-3px); }
+        .location { color: #94a3b8; margin-top: 15px; font-size: 0.95rem; }
+        
+        section { padding: 50px 0; border-bottom: 1px solid #1e293b; }
+        section:last-child { border-bottom: none; }
+        h2 {
+            font-size: 2rem; font-weight: 600; color: #f8fafc;
+            margin-bottom: 30px; display: flex; align-items: center; gap: 15px;
+        }
+        h2 i { color: #38bdf8; font-size: 1.8rem; width: 35px; }
+        
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        .card {
+            background: #1e293b; border-radius: 16px; padding: 25px;
+            border: 1px solid #334155; transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover { border-color: #38bdf8; box-shadow: 0 10px 30px -10px rgba(56,189,248,0.2); }
+        .card h3 { color: #f8fafc; font-size: 1.3rem; margin-bottom: 5px; }
+        .card .meta { color: #38bdf8; font-size: 0.9rem; margin-bottom: 15px; display: block; }
+        .card p, .card li { color: #cbd5e1; font-size: 0.95rem; margin-bottom: 8px; }
+        .card ul { padding-left: 20px; }
+        
+        .skills-container {
+            display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;
+        }
+        .skill-tag {
+            background: #334155; color: #cbd5e1; padding: 6px 16px;
+            border-radius: 20px; font-size: 0.9rem; font-weight: 500;
+            border: 1px solid #475569; transition: all 0.3s ease;
+        }
+        .skill-tag:hover { background: #38bdf8; color: #0f172a; border-color: #38bdf8; }
+        
+        .highlight { color: #fbbf24; font-weight: 600; }
+        .ai-badge {
+            font-size: 0.8rem; background: #fbbf24; color: #000; padding: 2px 10px;
+            border-radius: 12px; margin-left: 10px; font-weight: 600;
+        }
+        
+        footer {
+            text-align: center; padding: 30px 0; color: #64748b;
+            font-size: 0.9rem; border-top: 1px solid #1e293b;
+        }
+        
+        @media (max-width: 768px) {
+            .grid-2 { grid-template-columns: 1fr; }
+            h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="https://ui-avatars.com/api/?name=Arsalan+Khan&background=38bdf8&color=fff&size=128&bold=true" alt="Arsalan Khan" class="profile-img">
+            <h1>Khan Arsalan Mohammed Javed</h1>
+            <p class="title">Computer Engineer | Android Developer | AI Enthusiast</p>
+            <div class="contact-links">
+                <a href="mailto:arsalanbinkhan@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/arsalan-khan-0b2305300" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/arsalanbinkhan-beep" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+            <p class="location"><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra, India</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Education -->
+        <section>
+            <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>M.H. Saboo Siddik Polytechnic</h3>
+                    <span class="meta">Jun 2023 – May 2026</span>
+                    <p>Diploma in Computer Engineering</p>
+                    <p>Relevant Coursework: DBMS, C++, Data Structures, OOP, Assembly Language</p>
+                </div>
+                <div class="card">
+                    <h3>Iqra Islamic School And Makhtab</h3>
+                    <span class="meta">Completed: April 2023</span>
+                    <p>Secondary School Certificate (10th)</p>
+                    <p>Score: <strong>87.20%</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section>
+            <h2><i class="fas fa-code"></i> Technical Skills</h2>
+            <div class="card">
+                <div class="skills-container">
+                    <span class="skill-tag">Kotlin</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">C++</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">SQL</span>
+                    <span class="skill-tag">Android SDK</span>
+                    <span class="skill-tag">Jetpack Compose</span>
+                    <span class="skill-tag">Firebase</span>
+                    <span class="skill-tag">Retrofit</span>
+                    <span class="skill-tag">Room Database</span>
+                    <span class="skill-tag">MySQL</span>
+                    <span class="skill-tag">Git & GitHub</span>
+                    <span class="skill-tag">REST APIs</span>
+                    <span class="skill-tag">Hybrid AI Systems</span>
+                    <span class="skill-tag">Recommendation Engines</span>
+                    <span class="skill-tag">scikit-learn</span>
+                    <span class="skill-tag">UI/UX Design</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section>
+            <h2><i class="fas fa-briefcase"></i> Experience</h2>
+            <div class="card">
+                <h3>Android Development Intern</h3>
+                <span class="meta">SquareOff Consultants | Jun 2025 – Aug 2025 (3 months)</span>
+                <ul>
+                    <li>Developed and tested Android applications using Kotlin and modern frameworks.</li>
+                    <li>Engaged in hands-on training for app design, API integration, and debugging.</li>
+                    <li>Collaborated with senior developers to implement new features and fixes.</li>
+                    <li>Demonstrated adaptability and quick learning of new tools and codebases.</li>
+                </ul>
+                <p style="margin-top: 10px;"><strong>Recognition:</strong> Letter of Experience awarded for sincerity and hard work.</p>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section>
+            <h2><i class="fas fa-rocket"></i> Featured Projects</h2>
+            
+            <!-- VenueGo - Special Highlight -->
+            <div class="card" style="border: 2px solid #fbbf24; margin-bottom: 30px; background: linear-gradient(135deg, #1e293b 0%, #1a1f2e 100%);">
+                <h3>🚀 VenueGo <span class="ai-badge">🏆 Capstone Project</span></h3>
+                <span class="meta">AI-Powered Event Venue Booking App</span>
+                <p>A smart Android application for discovering and booking event venues, powered by a <span class="highlight">custom Hybrid AI Recommendation System</span> built entirely from scratch.</p>
+                
+                <div style="background: #0f172a; padding: 18px; border-radius: 12px; margin: 18px 0; border-left: 4px solid #fbbf24;">
+                    <p style="font-size: 1.1rem; margin-bottom: 8px;"><strong>🧠 HARVS — Hybrid AI Venue Recommendation System</strong></p>
+                    <p style="color: #cbd5e1;">My proprietary AI algorithm that combines <span class="highlight">collaborative filtering</span>, <span class="highlight">content-based filtering</span>, and <span class="highlight">heuristic scoring</span> to deliver intelligent, personalized venue recommendations based on user preferences, budget, location, and behavioral patterns.</p>
+                </div>
+                
+                <p><strong>Key Features:</strong> AI-driven smart search, Google Maps integration, booking calendar, payment gateway, user reviews & ratings</p>
+                <p><strong>Tech Stack:</strong> Kotlin, XML, Firebase Firestore, Firebase Auth, Python, scikit-learn</p>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h3>FluxTalk</h3>
+                    <span class="meta">Real-time Chat App (WhatsApp Clone)</span>
+                    <p>Full-featured messaging app with real-time chat, online/offline status, and profile management using Firebase.</p>
+                    <p><strong>Tech Stack:</strong> Kotlin, Firebase Realtime Database, Firebase Auth</p>
+                </div>
+                <div class="card">
+                    <h3>VibeMind</h3>
+                    <span class="meta">Music Player App</span>
+                    <p>Feature-rich music player with playlist creation, notification controls, and device storage integration with smooth UI/UX.</p>
+                </div>
+                <div class="card">
+                    <h3>WeatherWave</h3>
+                    <span class="meta">Real-time Weather App</span>
+                    <p>Displays current weather, 7-day forecasts, and air quality using OpenWeatherMap API with location auto-detect.</p>
+                </div>
+                <div class="card">
+                    <h3>Library Management System</h3>
+                    <span class="meta">C++ OOP Micro-Project</span>
+                    <p>Terminal-based system for managing books, members, issuing/returns, and fines using OOP principles in C++.</p>
+                </div>
+                <div class="card">
+                    <h3>Restaurant Database</h3>
+                    <span class="meta">SQL DBMS Micro-Project</span>
+                    <p>Designed a normalized relational database with complex SQL queries for business intelligence and reporting.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="https://github.com/arsalanbinkhan-beep" target="_blank" style="background: #38bdf8; color: #0f172a; padding: 14px 32px; border-radius: 30px; text-decoration: none; font-weight: 600; font-size: 1rem; transition: all 0.3s ease; display: inline-block;">
+                    <i class="fab fa-github"></i> View All Projects on GitHub
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Khan Arsalan Mohammed Javed | Built with passion for Android & AI</p>
+    </footer>
+</body>
+</html>
